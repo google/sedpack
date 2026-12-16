@@ -20,7 +20,7 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 criterion = "0.8.2"
-flatbuffers = "25.12"
+flatbuffers = "26.12"
 flate2 = { version = "1.1.9" }
 glob = "0.3.4"
 lz4_flex = { version = "0.14.0", default-features = false , features = ["frame"] }
