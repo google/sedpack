@@ -11,10 +11,10 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.4.12",
+    "astro": "^7.5.4",
     "satteri-mathjax": "^0.3.0",
     "sharp": "^0.35.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "satteri": ">=0.9.5"
